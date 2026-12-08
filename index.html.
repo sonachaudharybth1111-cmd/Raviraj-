@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Think with Raviraj | AI, टेक्नोलॉजी और मज़ेदार फ़ैक्ट्स</title>
+<meta name="description" content="Think with Raviraj - हिंदी में AI, टेक्नोलॉजी, फन फ़ैक्ट्स और एंटरटेनमेंट।">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#05030f;--c1:#7c3aed;--c2:#06b6d4;--c3:#f43f5e;--glass:rgba(255,255,255,.06);--line:rgba(255,255,255,.14);}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Poppins',sans-serif;background:var(--bg);color:#fff;overflow-x:hidden;}
+#bg{position:fixed;inset:0;z-index:-2;}
+.glow{position:fixed;width:520px;height:520px;border-radius:50%;filter:blur(120px);opacity:.35;z-index:-1;animation:drift 14s ease-in-out infinite alternate;}
+.g1{background:var(--c1);top:-120px;left:-120px;}
+.g2{background:var(--c2);bottom:-160px;right:-120px;animation-delay:-6s;}
+@keyframes drift{to{transform:translate(120px,80px) scale(1.2);}}
+nav{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:16px 6%;backdrop-filter:blur(14px);background:rgba(5,3,15,.55);border-bottom:1px solid var(--line);z-index:10;}
+.logo{font-weight:800;font-size:1.15rem;background:linear-gradient(90deg,var(--c2),var(--c1),var(--c3));-webkit-background-clip:text;color:transparent;}
+nav a{color:#cfd3ff;text-decoration:none;margin-left:22px;font-size:.9rem;transition:.3s;}
+nav a:hover{color:#fff;text-shadow:0 0 12px var(--c2);}
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 6% 60px;perspective:900px;}
+.badge{padding:8px 18px;border:1px solid var(--line);border-radius:50px;background:var(--glass);font-size:.8rem;letter-spacing:1px;margin-bottom:26px;animation:float 4s ease-in-out infinite;}
+h1{font-size:clamp(2.6rem,9vw,6rem);font-weight:800;line-height:1.05;transform-style:preserve-3d;transition:transform .15s;}
+h1 span{background:linear-gradient(120deg,var(--c2),var(--c1),var(--c3),var(--c2));background-size:300% 300%;-webkit-background-clip:text;color:transparent;animation:shine 6s linear infinite;}
+@keyframes shine{to{background-position:300% 50%;}}
+@keyframes float{50%{transform:translateY(-12px);}}
+.sub{font-family:'Tiro Devanagari Hindi',serif;font-size:clamp(1.1rem,3.5vw,1.6rem);color:#c9ccf5;margin:24px 0 38px;max-width:680px;}
+.btn{display:inline-block;padding:16px 38px;border-radius:60px;font-weight:600;text-decoration:none;color:#fff;background:linear-gradient(135deg,var(--c1),var(--c3));box-shadow:0 0 30px rgba(124,58,237,.6);transition:.35s;position:relative;overflow:hidden;}
+.btn:hover{transform:translateY(-4px) scale(1.05);box-shadow:0 0 55px rgba(244,63,94,.7);}
+.btn.alt{background:var(--glass);border:1px solid var(--line);box-shadow:none;margin-left:12px;}
+.wrap{max-width:1150px;margin:0 auto;padding:110px 6% 40px;}
+h2{font-size:clamp(1.8rem,5vw,2.8rem);font-weight:800;text-align:center;margin-bottom:12px;}
+h2 span{background:linear-gradient(90deg,var(--c2),var(--c3));-webkit-background-clip:text;color:transparent;}
+.lead{text-align:center;color:#aab0e0;margin-bottom:50px;font-family:'Tiro Devanagari Hindi',serif;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;perspective:1000px;}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:22px;padding:14px;backdrop-filter:blur(12px);transform-style:preserve-3d;transition:transform .2s,box-shadow .3s;will-change:transform;}
+.card:hover{box-shadow:0 25px 70px rgba(124,58,237,.45);}
+.thumb{aspect-ratio:16/9;border-radius:14px;background:linear-gradient(135deg,#1b1147,#3b0f5c,#0b3a52);display:flex;align-items:center;justify-content:center;font-size:3rem;transform:translateZ(40px);}
+.card h3{margin:16px 6px 6px;font-size:1.05rem;transform:translateZ(30px);}
+.card p{margin:0 6px 10px;color:#aab0e0;font-size:.88rem;transform:translateZ(20px);}
+.about{display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:center;}
+.orb{width:230px;height:230px;border-radius:50%;background:conic-gradient(from 0deg,var(--c1),var(--c2),var(--c3),var(--c1));animation:spin 9s linear infinite;display:flex;align-items:center;justify-content:center;box-shadow:0 0 80px rgba(6,182,212,.5);}
+.orb div{width:208px;height:208px;border-radius:50%;background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:4rem;animation:spin 9s linear infinite reverse;}
+@keyframes spin{to{transform:rotate(360deg);}}
+.about p{max-width:520px;color:#c9ccf5;line-height:1.9;font-family:'Tiro Devanagari Hindi',serif;font-size:1.1rem;}
+.links{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;}
+.links a{padding:14px 30px;border-radius:50px;border:1px solid var(--line);background:var(--glass);color:#fff;text-decoration:none;transition:.3s;}
+.links a:hover{background:linear-gradient(135deg,var(--c1),var(--c2));transform:translateY(-5px);box-shadow:0 0 30px rgba(6,182,212,.6);}
+footer{text-align:center;padding:50px 6%;color:#7f86b8;font-size:.85rem;}
+.reveal{opacity:0;transform:translateY(50px);transition:1s;}
+.reveal.show{opacity:1;transform:none;}
+</style>
+</head>
+<body>
+<canvas id="bg"></canvas>
+<div class="glow g1"></div><div class="glow g2"></div>
+<nav><div class="logo">Think with Raviraj</div><div><a href="#videos">वीडियो</a><a href="#about">परिचय</a><a href="#contact">संपर्क</a></div></nav>
+
+<section class="hero">
+<div class="badge">✦ AI · टेक · फन फ़ैक्ट्स ✦</div>
+<h1 id="title">Think with<br><span>Raviraj</span></h1>
+<p class="sub">हिंदी में AI, टेक्नोलॉजी और हैरान कर देने वाले फ़ैक्ट्स, एक नए अंदाज़ में।</p>
+<div><a class="btn" href="https://www.youtube.com/@ThinkwithRaviraj?sub_confirmation=1" target="_blank">▶ सब्सक्राइब करें</a><a class="btn alt" href="#videos">वीडियो देखें</a></div>
+</section>
+
+<section class="wrap" id="videos">
+<h2 class="reveal">मेरे <span>चुनिंदा वीडियो</span></h2>
+<p class="lead reveal">जो भी देखे, देखता ही रह जाए</p>
+<div class="grid">
+<a class="card reveal" href="https://www.youtube.com/@ThinkwithRaviraj" target="_blank" style="text-decoration:none;color:#fff"><div class="thumb">🤖</div><h3>AI की दुनिया</h3><p>AI कैसे हमारी ज़िंदगी बदल रहा है</p></a>
+<a class="card reveal" href="https://www.youtube.com/@ThinkwithRaviraj" target="_blank" style="text-decoration:none;color:#fff"><div class="thumb">🚀</div><h3>टेक्नोलॉजी अपडेट</h3><p>नई टेक की आसान हिंदी में जानकारी</p></a>
+<a class="card reveal" href="https://www.youtube.com/@ThinkwithRaviraj" target="_blank" style="text-decoration:none;color:#fff"><div class="thumb">🤯</div><h3>हैरान करने वाले फ़ैक्ट्स</h3><p>ऐसी बातें जो आपने पहले नहीं सुनीं</p></a>
+</div>
+</section>
+
+<section class="wrap" id="about">
+<h2 class="reveal">मेरे <span>बारे में</span></h2>
+<p class="lead reveal">सोचिए अलग, देखिए अलग</p>
+<div class="about reveal">
+<div class="orb"><div>🎬</div></div>
+<p>नमस्ते, मैं रविराज चौधरी हूँ। "Think with Raviraj" पर मैं AI, टेक्नोलॉजी और मज़ेदार फ़ैक्ट्स को सीधी और आसान हिंदी में आप तक पहुँचाता हूँ, ताकि हर कोई नई दुनिया को समझ सके।</p>
+</div>
+</section>
+
+<section class="wrap" id="contact">
+<h2 class="reveal"><span>जुड़िए</span> मेरे साथ</h2>
+<p class="lead reveal">हर नया वीडियो सबसे पहले पाइए</p>
+<div class="links reveal">
+<a href="https://www.youtube.com/@ThinkwithRaviraj?sub_confirmation=1" target="_blank">▶ यूट्यूब</a>
+<a href="https://www.instagram.com/" target="_blank">📸 इंस्टाग्राम</a>
+</div>
+</section>
+<footer>© 2026 Think with Raviraj · सर्वाधिकार सुरक्षित</footer>
+
+<script>
+const cv=document.getElementById('bg'),cx=cv.getContext('2d');let W,H,P=[];
+function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight;P=Array.from({length:Math.min(90,W/12)},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2+.5,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4}));}
+addEventListener('resize',rs);rs();
+(function draw(){cx.clearRect(0,0,W,H);P.forEach((p,i)=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;cx.fillStyle='rgba(160,180,255,.8)';cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.fill();for(let j=i+1;j<P.length;j++){const q=P[j],d=Math.hypot(p.x-q.x,p.y-q.y);if(d<120){cx.strokeStyle='rgba(124,58,237,'+(1-d/120)*.35+')';cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke();}}});requestAnimationFrame(draw);})();
+document.querySelectorAll('.card').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='rotateY('+x*18+'deg) rotateX('+(-y*18)+'deg) scale(1.04)';});c.addEventListener('mouseleave',()=>c.style.transform='');});
+const t=document.getElementById('title');addEventListener('mousemove',e=>{t.style.transform='rotateY('+(e.clientX/innerWidth-.5)*14+'deg) rotateX('+(-(e.clientY/innerHeight-.5))*10+'deg)';});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');}}),{threshold:.2});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
